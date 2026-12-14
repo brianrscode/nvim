@@ -1,5 +1,11 @@
 # Configuraciones de neovim
 
+## Instalación
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/brianrscode/nvim/main/install.sh | sh
+```
+
 ## Vistas
 
 <!-- markdownlint-disable MD033 -->
